@@ -6,6 +6,7 @@ from pydantic import Field
 
 class Settings(BaseSettings):
     gemini_api_key : str
+    groq_api_key : str
     embedding_model : str = "all-MiniLM-L6-v2"
     gemini_model : str = "models/gemini-3.8-flash"
     top_k : int = 5
